@@ -1,4 +1,4 @@
 interface:
   display_name: "Arc Cut · 弧线短片导演"
-  short_description: "围绕同一条弧线设计短片，输出分镜、逐镜提示词和帧级剪辑表"
-  default_prompt: "用 $arc-cut 为一家山间酒店策划 20 秒的弧线匹配短片。只做分镜与提示词，不生成媒体。"
+  short_description: "用弧线串起镜头，编排中英题签和地方乐器转场，核对主音切点"
+  default_prompt: "用 $arc-cut 策划一支 20 秒山东短片，给出中英题签和柳琴转场表，只做规划。"
