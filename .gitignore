@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+runs/
+output/
+media/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.png
+*.jpg
+*.webp
